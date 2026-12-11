@@ -1,0 +1,24 @@
+/* 和 DESIGN.md 的示例值配套。 */
+:root {
+  --background: #e2e3e6;
+  --surface: #f3f3f5;
+  --text: #37363c;
+  --muted: #625f68;
+  --action: #434247;
+  --action-text: #fff;
+  --accent: #e63a7a;
+  --focus: #a8124b;
+  --error: #9d2437;
+  --space-1: .5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --text-body: 1rem;
+  --text-small: .875rem;
+  --text-title: clamp(2.5rem, 6vw, 4.5rem);
+  --text-section: clamp(1.75rem, 4vw, 2.5rem);
+  --line-body: 1.65;
+  --line-title: 1.15;
+  --width-content: 75rem;
+}

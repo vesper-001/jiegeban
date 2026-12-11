@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>借个版 · 今日狂奔的设计选样册</title>
+  <link rel="stylesheet" href="studio.css">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="../index.html" aria-label="返回设计系统教程"><img id="avatar" alt=""><strong>借个版</strong><small>今日狂奔</small></a>
+      <nav id="formats" aria-label="设计类型"></nav>
+      <div class="tools">
+        <button id="saved" aria-pressed="false">我的收藏</button>
+        <button id="guide">使用说明</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <div><h1>设计<span>选样册</span></h1><p>填一次标题，看看同一句话的九种排法。</p></div>
+      <div class="try">
+        <label id="pen" for="headline"></label>
+        <input id="headline" maxlength="24" placeholder="输入你的标题，所有预览一起换" aria-label="试用标题">
+        <button id="sample">试个例子</button>
+      </div>
+    </section>
+    <div class="filterrow">
+      <div id="filters" class="row" role="group" aria-label="按用途筛选"></div>
+      <div id="sizes" class="row" role="group" aria-label="预览尺寸"></div>
+    </div>
+    <div id="gallery"></div>
+    <div id="empty" hidden>这里还没有收藏的版式。<button>查看所有版式</button></div>
+    <footer><span>今日狂奔　/　借个版</span><button id="license">开源与素材说明 ↗</button></footer>
+  </main>
+  <dialog id="editor" aria-labelledby="styleName">
+    <div class="topline">
+      <h2 id="styleName"></h2>
+      <div class="row" id="switch"></div>
+      <button class="close" aria-label="关闭编辑器">×</button>
+    </div>
+    <div class="work">
+      <section class="display">
+        <div id="preview"></div>
+        <div class="row" id="controls"></div>
+      </section>
+      <aside>
+        <div class="row" id="panels"><button>编辑内容</button><button>设计规范</button></div>
+        <div id="fields">
+          <label>标题<input id="title" maxlength="24"></label>
+          <label>栏目或品牌<input id="brand" maxlength="28"></label>
+          <label>简介<textarea id="desc" rows="3" maxlength="80"></textarea></label>
+          <label id="extra">展开后的正文<textarea id="bodyCopy" rows="3" maxlength="500"></textarea></label>
+          <div class="row tweak">
+            <label class="color"><input type="color" id="accent">强调色</label>
+            <label class="upload" id="replace">更换图片<input type="file" id="image" accept="image/jpeg,image/png,image/webp"></label>
+            <button id="reset">恢复示例</button>
+          </div>
+        </div>
+        <div id="rules" hidden></div>
+        <div class="actions">
+          <button id="download" class="primary"></button>
+          <button id="copy">复制给 AI 的设计要求</button>
+        </div>
+        <div id="state" role="status"></div>
+      </aside>
+    </div>
+  </dialog>
+  <dialog id="about" aria-labelledby="aboutTitle">
+    <div class="topline"><h2 id="aboutTitle">怎么用借个版</h2><button class="close" aria-label="关闭说明">×</button></div>
+    <div class="notes">
+      <h3>先看自己的标题</h3><p>输入标题，九套设计会跟着变。点爱心收藏，再打开「我的收藏」并排挑选。收藏保存在当前浏览器，编辑内容只在本次打开期间保留。</p>
+      <h3>点开喜欢的版式</h3><p>改文案、调颜色。带画作的版式可以换成自己的照片。切到图文或视频，刚刚填的内容会一起带过去。</p>
+      <h3>带走文件，或交给 AI 接着做</h3><p>网页下载为独立 HTML，可直接打开。图文是 1080 × 1440 的 PNG。视频是 1080 × 1920 的 6 秒无声 WebM 片头。推荐使用新版桌面 Chrome 或 Edge。</p>
+      <p>想扩展成完整网站，可以把 HTML 和「设计规范」里的 DESIGN.md 一起交给编程助手。</p>
+      <h3 id="credits">开源与素材</h3><p>编辑器与模板采用 MIT 许可。小狼头像仅作今日狂奔署名，使用模板时不附带头像。四幅画作来自大都会艺术博物馆开放馆藏。详见随附 README。</p>
+    </div>
+  </dialog>
+  <script src="art.js"></script>
+  <script src="designs.js"></script>
+  <script src="media.js"></script>
+  <script src="studio.js"></script>
+</body>
+</html>
