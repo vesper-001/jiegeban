@@ -140,7 +140,7 @@
 
 - **The Met Open Access** · 找公有领域艺术图像。打开作品页，看到 Open Access 标记再下载。例如《神奈川冲浪里》可拿来试杂志版式。 该馆开放馆藏中的公有领域图像按 CC0 提供，逐条确认标记。 [The Met Open Access](https://www.metmuseum.org/art/collection/search/45434)
 
-- **Openverse** · 按许可筛图片。按允许商业使用或修改筛选，回到原出处核对作者和许可，再把它写进素材表。 公开检索。使用条件取决于具体作品和原出处。 [Openverse](https://openverse.org/)
+- **Wikimedia Commons** · 找图片并核对署名。搜索主题，打开具体文件的说明页，查看作者、许可和改编条件。把原文件和署名要求记进素材表。 公开检索。每个文件的使用条件以其说明页为准。这里打开馆外复用指南。 [Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia)
 
 - **Google Fonts Knowledge** · 选字体并做层级。先用自己的长标题试字宽，再检查中文覆盖、大小和粗细。下载前读具体字体的许可。 知识库可公开浏览，字体按具体条目使用。 [Google Fonts Knowledge](https://fonts.google.com/knowledge)
 
